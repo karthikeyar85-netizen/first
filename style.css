@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap');
+body{
+    
+    height:auto;
+}
+.card{
+    display:flex;
+    width:400px;
+   margin:20px auto;
+   background-color:#8fb772;
+    border-bottom:10px solid #065317;
+    text-align:center;
+    padding:20px;
+    font-family:'Cinzel', serif;
+     box-shadow: 5px 5px 10px 2px gray;
+}
+.avatar{
+    width:150px;
+    margin-right:20px;
+     box-shadow: 0px 0px 15px #065317;
+}
+bg{
+    border:1px dotted #065317;
+}
+
